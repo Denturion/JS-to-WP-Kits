@@ -1,0 +1,50 @@
+{
+  "plugin": {
+    "name": "WooCommerce Addon",
+    "slug": "woocommerce-addon",
+    "namespace": "WooCommerceAddon",
+    "description": "Extend WooCommerce without writing PHP from scratch. Custom product meta, hooks, and a React settings panel.",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "authorUri": "https://example.com",
+    "textDomain": "woocommerce-addon",
+    "requiresWp": "6.0",
+    "requiresPhp": "8.0"
+  },
+  "features": {
+    "adminMenu": true,
+    "settingsPage": true,
+    "restApi": true,
+    "httpClient": false
+  },
+  "settings": [
+    {
+      "key": "enable_custom_meta",
+      "label": "Enable Custom Product Meta",
+      "type": "boolean",
+      "default": true,
+      "description": "Add custom meta fields to WooCommerce product pages"
+    },
+    {
+      "key": "meta_field_label",
+      "label": "Custom Meta Field Label",
+      "type": "text",
+      "default": "Custom Info",
+      "description": "Label shown next to the custom meta field on product pages"
+    },
+    {
+      "key": "show_on_shop",
+      "label": "Show on Shop Page",
+      "type": "boolean",
+      "default": false,
+      "description": "Display the custom meta on the main shop/archive page"
+    },
+    {
+      "key": "rest_endpoint_prefix",
+      "label": "REST Endpoint Prefix",
+      "type": "text",
+      "default": "extended-products",
+      "description": "URL prefix for the extended product data REST endpoint"
+    }
+  ]
+}

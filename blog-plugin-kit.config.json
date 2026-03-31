@@ -1,0 +1,50 @@
+{
+  "plugin": {
+    "name": "Blog Plugin",
+    "slug": "blog-plugin",
+    "namespace": "BlogPlugin",
+    "description": "A blogging plugin with Custom Post Types, REST endpoints, and a React admin panel.",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "authorUri": "https://example.com",
+    "textDomain": "blog-plugin",
+    "requiresWp": "6.0",
+    "requiresPhp": "8.0"
+  },
+  "features": {
+    "adminMenu": true,
+    "settingsPage": true,
+    "restApi": true,
+    "httpClient": false
+  },
+  "settings": [
+    {
+      "key": "posts_per_page",
+      "label": "Posts Per Page",
+      "type": "number",
+      "default": 10,
+      "description": "Number of posts to show per page in the REST API"
+    },
+    {
+      "key": "enable_comments",
+      "label": "Enable Comments",
+      "type": "boolean",
+      "default": true,
+      "description": "Allow comments on blog posts"
+    },
+    {
+      "key": "excerpt_length",
+      "label": "Excerpt Length",
+      "type": "number",
+      "default": 55,
+      "description": "Number of words in auto-generated excerpts"
+    },
+    {
+      "key": "featured_category",
+      "label": "Featured Category Slug",
+      "type": "text",
+      "default": "featured",
+      "description": "Category slug to use for featured posts"
+    }
+  ]
+}

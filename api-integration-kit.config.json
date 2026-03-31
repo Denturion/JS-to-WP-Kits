@@ -1,0 +1,57 @@
+{
+  "plugin": {
+    "name": "API Integration",
+    "slug": "api-integration",
+    "namespace": "ApiIntegration",
+    "description": "Securely connect WordPress to any external API. Credentials stay server-side, always.",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "authorUri": "https://example.com",
+    "textDomain": "api-integration",
+    "requiresWp": "6.0",
+    "requiresPhp": "8.0"
+  },
+  "features": {
+    "adminMenu": true,
+    "settingsPage": true,
+    "restApi": true,
+    "httpClient": true
+  },
+  "settings": [
+    {
+      "key": "api_key",
+      "label": "API Key",
+      "type": "text",
+      "default": "",
+      "description": "Your external API key — stored server-side, never exposed to the browser"
+    },
+    {
+      "key": "api_base_url",
+      "label": "API Base URL",
+      "type": "url",
+      "default": "https://api.example.com/v1",
+      "description": "Base URL for the external API"
+    },
+    {
+      "key": "request_timeout",
+      "label": "Request Timeout (seconds)",
+      "type": "number",
+      "default": 10,
+      "description": "Maximum seconds to wait for an API response"
+    },
+    {
+      "key": "enable_caching",
+      "label": "Enable Response Caching",
+      "type": "boolean",
+      "default": true,
+      "description": "Cache API responses using WordPress transients"
+    },
+    {
+      "key": "cache_ttl",
+      "label": "Cache Duration (seconds)",
+      "type": "number",
+      "default": 3600,
+      "description": "How long to cache API responses (default: 1 hour)"
+    }
+  ]
+}
